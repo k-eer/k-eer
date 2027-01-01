@@ -134,13 +134,13 @@
 ## 📊 GitHub в цифрах
 
 <p align="center">
-  <img width="400" src="https://github-readme-stats.vercel.app/api?username=k-eer&amp;show_icons=true&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;icon_color=A78BFA&amp;text_color=C9D1D9&amp;rank_icon=github&amp;locale=ru" alt="Статистика GitHub: звёзды, коммиты, пул-реквесты, вопросы и вклад" />
+  <img width="420" src="assets/stats-card.svg" alt="Статистика GitHub: 8 проектов, около 11 миллионов байт кода, 5 языков" />
   &nbsp;
-  <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-eer&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;text_color=C9D1D9&amp;locale=ru" alt="Наиболее используемые языки: HTML, JavaScript, CSS" />
+  <img width="420" src="assets/langs-card.svg" alt="Наиболее используемые языки: HTML 78.5%, TypeScript 9.3%, Python 5.4%, JavaScript 4.9%, CSS 1.9%" />
 </p>
 
 <p align="center">
-  <img width="66%" src="https://streak-stats.demolab.com?user=k-eer&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=22D3EE&amp;fire=F472B6&amp;currStreakNum=FFFFFF&amp;currStreakLabel=A78BFA&amp;sideNums=22D3EE&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;locale=ru" alt="Серия контрибуций: текущая и самая длинная" />
+  <img width="62%" src="https://streak-stats.demolab.com?user=k-eer&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=22D3EE&amp;fire=F472B6&amp;currStreakNum=FFFFFF&amp;currStreakLabel=A78BFA&amp;sideNums=22D3EE&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;locale=ru" alt="Серия контрибуций: текущая и самая длинная" />
 </p>
 
 ## 🐍 Змейка вклада

@@ -1,0 +1,52 @@
+name: Update Stats Cards
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch GitHub stats
+        id: stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p .cache
+          curl -sS -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/users/k-eer/repos?per_page=100" -o .cache/repos.json
+          node -e "
+            const fs = require('fs');
+            const repos = JSON.parse(fs.readFileSync('.cache/repos.json', 'utf8'));
+            const langs = {};
+            let stars = 0;
+            for (const r of repos) stars += r.stargazers_count || 0;
+            fs.writeFileSync('.cache/summary.json', JSON.stringify({ repos: repos.length, stars }));
+          "
+
+      - name: Render cards
+        run: node scripts/render-stats.mjs
+
+      - name: Commit updated cards
+        run: |
+          if git diff --quiet -- assets/stats-card.svg assets/langs-card.svg; then
+            echo "cards are up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-card.svg assets/langs-card.svg
+          git commit -m "chore(stats): refresh stats cards"
+          git push
