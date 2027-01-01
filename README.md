@@ -134,9 +134,9 @@
 ## 📊 GitHub в цифрах
 
 <p align="center">
-  <img width="360" src="assets/stats-card.svg" alt="Статистика GitHub: проекты, объём кода, языки, звёзды и подписчики" />
+  <img width="360" src="assets/stats.svg" alt="Статистика GitHub: проекты, объём кода, языки, звёзды и подписчики" />
   &nbsp;
-  <img width="360" src="assets/langs-card.svg" alt="Наиболее используемые языки: HTML 78.5%, TypeScript 9.3%, Python 5.4%, JavaScript 4.9%, CSS 1.9%" />
+  <img width="360" src="assets/langs.svg" alt="Наиболее используемые языки: HTML 78.5%, TypeScript 9.3%, Python 5.4%, JavaScript 4.9%, CSS 1.9%" />
 </p>
 
 <p align="center">

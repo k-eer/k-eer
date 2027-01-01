@@ -104,6 +104,6 @@ const langs = card('Языки в проектах', 'HTML ДОМИНИРУЕТ 
   color: PALETTE[r.lang] || FALLBACK[i % FALLBACK.length]
 })), Math.max(data.rows[0] ? data.rows[0].pct : 100, 1));
 
-writeFileSync(join(ROOT, 'assets', 'stats-card.svg'), stats + NL, 'utf8');
-writeFileSync(join(ROOT, 'assets', 'langs-card.svg'), langs + NL, 'utf8');
+writeFileSync(join(ROOT, 'assets', 'stats.svg'), stats + NL, 'utf8');
+writeFileSync(join(ROOT, 'assets', 'langs.svg'), langs + NL, 'utf8');
 console.log('rendered: repos=' + data.repos + ' followers=' + data.followers + ' stars=' + data.stars + ' langs=' + data.rows.map((r) => r.lang + ' ' + r.pct + '%').join(', '));
