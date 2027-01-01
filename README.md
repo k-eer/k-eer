@@ -8,16 +8,16 @@
 
 <p align="center">
   <a href="https://k-eer.github.io/" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/live_site-k-eer.github.io-22d3ee?style=for-the-badge&labelColor=0d1117" alt="Открыть живой сайт k-eer.github.io" />
+    <img src="https://img.shields.io/badge/live%20site-k--eer.github.io-22d3ee?style=for-the-badge&labelColor=0d1117" alt="Открыть живой сайт k-eer.github.io" />
   </a>
   <a href="https://github.com/k-eer/k-eer.github.io" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/site_source-k-eer.github.io-a78bfa?style=for-the-badge&labelColor=0d1117" alt="Репозиторий сайта" />
+    <img src="https://img.shields.io/badge/site%20source-k--eer.github.io-a78bfa?style=for-the-badge&labelColor=0d1117" alt="Репозиторий сайта" />
   </a>
   <a href="https://github.com/k-eer?tab=repositories" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/all_repos-k-eer-f472b6?style=for-the-badge&labelColor=0d1117" alt="Все репозитории" />
+    <img src="https://img.shields.io/badge/all%20repos-k--eer-f472b6?style=for-the-badge&labelColor=0d1117" alt="Все репозитории" />
   </a>
   <a href="https://github.com/k-eer/k-eer" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/profile_README-3d_animations-fbbf24?style=for-the-badge&labelColor=0d1117" alt="Профиль с 3D-анимациями" />
+    <img src="https://img.shields.io/badge/profile%20README-3d%20animations-fbbf24?style=for-the-badge&labelColor=0d1117" alt="Профиль с 3D-анимациями" />
   </a>
 </p>
 
