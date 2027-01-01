@@ -1,48 +1,116 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="k-eer — интерактивные веб-приложения" />
+  <img src="assets/hero-3d.svg" width="100%" alt="k-eer — 3D-анимированный профиль: плазменное ядро, орбиты и вращающийся куб" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?lines=%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F;%D0%A1%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D1%8B%2C%20%D0%BA%D0%B2%D0%B8%D0%B7%D1%8B%20%D0%B8%20%D0%B8%D0%B3%D1%80%D1%8B%20%E2%80%94%20%D0%B2%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%BC%20HTML-%D1%84%D0%B0%D0%B9%D0%BB%D0%B5;%D0%A7%D0%B8%D1%81%D1%82%D1%8B%D0%B9%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%20%C2%B7%20%D0%BF%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B5%20%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8%20%C2%B7%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%B4&amp;duration=3200&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=46&amp;font=Fira+Code&amp;size=22" alt="Создаю интерактивные веб-приложения · Симуляторы, квизы и игры — в одном HTML-файле · Чистый интерфейс · плавные анимации · открытый код" />
+  <img src="https://readme-typing-svg.demolab.com?lines=%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F;%D0%A1%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D1%8B%2C%20%D0%BA%D0%B2%D0%B8%D0%B7%D1%8B%20%D0%B8%20%D0%B8%D0%B3%D1%80%D1%8B%20%E2%80%94%20%D0%B2%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%BC%20HTML-%D1%84%D0%B0%D0%B9%D0%BB%D0%B5;3D-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B%20%C2%B7%20WebGL%20%C2%B7%20SVG-%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8%20%C2%B7%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%B4&amp;duration=3400&amp;pause=1000&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=52&amp;font=Fira+Code&amp;size=22" alt="Создаю интерактивные веб-приложения · Симуляторы, квизы и игры — в одном HTML-файле · 3D-интерфейсы · WebGL · SVG-анимации · открытый код" />
+</p>
+
+<p align="center">
+  <a href="https://k-eer.github.io/" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/🌐_живой_сайт-k-eer.github.io-22d3ee?style=for-the-badge&labelColor=0d1117" alt="Открыть живой сайт k-eer.github.io" />
+  </a>
+  <a href="https://github.com/k-eer/k-eer.github.io" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/📦_исходники_сайта-k-eer.github.io-a78bfa?style=for-the-badge&labelColor=0d1117" alt="Репозиторий сайта" />
+  </a>
+  <a href="https://github.com/k-eer?tab=repositories" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/★_все_репозитории-k-eer-f472b6?style=for-the-badge&labelColor=0d1117" alt="Все репозитории" />
+  </a>
 </p>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
+## 🚀 Живой 3D-сайт
+
+Весь профиль — не статичная картинка. На <a href="https://k-eer.github.io/" target="_blank" rel="noopener"><strong>k-eer.github.io</strong></a> живёт настоящая WebGL-сцена: жидкое ядро на GLSL-шейдере, орбитальные кольца со спутниками, звёздное поле, 3D-облако технологий с перетаскиванием, десятки анимаций и кастомный курсор.
+
 <table>
 <tr>
-<td width="53%" valign="top">
-<h3>👋 Обо мне</h3>
-<p>Разрабатываю <strong>интерактивные веб-приложения</strong>: бизнес-симуляторы, квизы и инструменты для мероприятий. Люблю формат <strong>single-file</strong> — когда приложение целиком живёт в одном HTML-файле, открывается в любом браузере и не требует сборки или сервера.</p>
-<ul>
-<li>🧩 <strong>Сейчас в работе:</strong> <a href="https://github.com/k-eer/oborot">Оборот</a>, <a href="https://github.com/k-eer/market-lab">Market Lab</a> и <a href="https://github.com/k-eer/quiz-pult">Quiz Pult</a></li>
-<li>🎯 <strong>Фокус:</strong> понятный интерфейс, плавные анимации и продуманный UX</li>
-<li>🌱 <strong>Открытый код:</strong> Market Lab распространяется под лицензией MIT</li>
-<li>⚡ <strong>Стек:</strong> HTML · CSS · JavaScript · Node.js</li>
-</ul>
+<td width="58%" valign="top">
+
+**Что внутри сайта**
+
+- 🧊 **3D-герой** — ядро на кастомном GLSL-шейдере (3D simplex noise + fresnel), каркасная оболочка, 2000+ частиц, параллакс за курсором и импульс по клику
+- 🌐 **Сфера технологий** — 16 подписей на вращающейся 3D-сфере, перетаскивается мышью, с инерцией
+- ✨ **~30 анимаций** — прелоадер, кастомный курсор, магнитные кнопки, кинетический заголовок, бегущие строки, reveal при скролле, 3D-куб, автопечать в терминале, tilt-карточки
+- 🧩 **Три проекта** с анимированными превью: столбцы, рисующийся график, эквалайзер с таймером
+- ♿ **Доступность** — prefers-reduced-motion, fallback без WebGL, семантическая разметка
+
 </td>
-<td width="47%" valign="top">
-<img src="assets/terminal.svg" width="100%" alt="Анимированный терминал: k-eer, проекты oborot, market-lab и quiz-pult" />
+<td width="42%" valign="center" align="center">
+
+<a href="https://k-eer.github.io/" target="_blank" rel="noopener">
+  <img src="assets/site-preview.png" alt="Превью 3D-сайта k-eer.github.io" width="100%" />
+</a>
+
+<br>
+
+**[Открыть сайт →](https://k-eer.github.io/)**
+
 </td>
 </tr>
 </table>
 
+## 🎮 Интерактив прямо здесь
+
+То, что ниже, анимировано прямо в README — SVG-шейдеры, SMIL-анимация и 3D-геометрия, без единой строки JavaScript.
+
+<details open>
+<summary><strong>🧊 Вращающийся 3D-куб</strong> — 12 рёбер и 6 граней в настоящей перспективе</summary>
+
+<p align="center">
+  <img src="assets/cube-3d.svg" width="360" alt="Вращающийся 3D-куб, отрисованный в перспективе через SMIL-анимацию координат вершин" />
+</p>
+
+</details>
+
+<details>
+<summary><strong>🧬 Плазменное ядро</strong> — feTurbulence + feDisplacementMap в реальном времени</summary>
+
+<p align="center">
+  <img src="assets/orb-3d.svg" width="360" alt="Плазменная сфера на SVG-фильтрах feTurbulence и feDisplacementMap" />
+</p>
+
+</details>
+
+<details>
+<summary><strong>💻 Живой терминал</strong> — автопечать команд и вывод</summary>
+
+<p align="center">
+  <img src="assets/terminal.svg" width="620" alt="Анимированный терминал: whoami, ls projects/, cat philosophy.txt, cat contacts.txt" />
+</details>
+
+<details>
+<summary><strong>🧰 Что внутри каждого проекта</strong> — фичи, стек и ссылки</summary>
+
+**Оборот** — пошаговый бизнес-симулятор производственной корпорации. Логика, интерфейс и данные — в одном HTML-файле.
+→ [github.com/k-eer/oborot](https://github.com/k-eer/oborot)
+
+**Market Lab** — интерактивный симулятор микроэкономики: 8 кампаний, Академия и Лаборатория, лицензия MIT.
+→ [github.com/k-eer/market-lab](https://github.com/k-eer/market-lab)
+
+**Quiz Pult** — офлайн-квиз для ведущего: пульт и экран проектора в одном файле, слайды PDF/PPTX, таймер, музыка и таблица очков с медалями.
+→ [github.com/k-eer/quiz-pult](https://github.com/k-eer/quiz-pult)
+
+</details>
+
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center">🛠️ Технологии</h2>
+## 🛠 Технологии
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,git,github,vscode" alt="HTML5, CSS3, JavaScript, Node.js, Git, GitHub, VS Code" />
 </p>
 
 <p align="center">
-  <img src="assets/tech-marquee.svg" width="100%" alt="Стек: HTML5, CSS3, JavaScript, Node.js, Git, GitHub, VS Code, SVG-анимации, Canvas, адаптивная вёрстка, UI/UX, single-file" />
+  <img src="assets/tech-marquee.svg" width="100%" alt="Бегущая строка со стеком: HTML5, CSS3, JavaScript, Node.js, Git, GitHub, VS Code, SVG-анимации, Canvas, адаптивная вёрстка, UI/UX, single-file" />
 </p>
 
-<h2 align="center">🚀 Избранные проекты</h2>
+## 📦 Избранные проекты
 
 <p align="center">
   <a href="https://github.com/k-eer/oborot"><img src="assets/project-oborot.svg" width="100%" alt="Оборот — пошаговый бизнес-симулятор производственной корпорации" /></a>
@@ -60,7 +128,7 @@
   <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center">📊 GitHub в цифрах</h2>
+## 📊 GitHub в цифрах
 
 <p align="center">
   <img width="400" src="https://github-readme-stats.vercel.app/api?username=k-eer&amp;show_icons=true&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;icon_color=A78BFA&amp;text_color=C9D1D9&amp;rank_icon=github&amp;locale=ru" alt="Статистика GitHub: звёзды, коммиты, пул-реквесты, вопросы и вклад" />
@@ -72,7 +140,7 @@
   <img width="66%" src="https://streak-stats.demolab.com?user=k-eer&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=22D3EE&amp;fire=F472B6&amp;currStreakNum=FFFFFF&amp;currStreakLabel=A78BFA&amp;sideNums=22D3EE&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;locale=ru" alt="Серия контрибуций: текущая и самая длинная" />
 </p>
 
-<h2 align="center">🐍 Змейка вклада</h2>
+## 🐍 Змейка вклада
 
 <p align="center">
   <picture>
@@ -83,7 +151,7 @@
 </p>
 
 <p align="center">
-  <sub>⭐ Понравились проекты? Поставьте звёздочку — это лучший способ поддержать открытый код.</sub>
+  <sub>Змейка пересобирается автоматически каждые 12 часов.</sub>
 </p>
 
 <p align="center">

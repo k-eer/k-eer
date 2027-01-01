@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="460" height="460" viewBox="0 0 460 460" role="img" aria-label="Плазменное ядро на SVG-фильтрах">
+<defs>
+<filter id="orbAPlasma" x="-45%" y="-45%" width="190%" height="190%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.016 0.021" numOctaves="3" seed="17" result="n">
+<animate attributeName="baseFrequency" dur="22s" repeatCount="indefinite" values="0.016 0.021;0.024 0.014;0.013 0.026;0.016 0.021"/>
+<animate attributeName="seed" dur="37s" repeatCount="indefinite" values="17;20;17"/>
+</feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="46" xChannelSelector="R" yChannelSelector="G" result="dm"/>
+<feGaussianBlur in="dm" stdDeviation="1.6" result="soft"/>
+<feMerge><feMergeNode in="soft"/><feMergeNode in="dm"/></feMerge>
+</filter>
+<radialGradient id="orbACore" cx=".34" cy=".3" r=".85">
+<stop offset="0" stop-color="#e0f7ff"/><stop offset=".26" stop-color="#67e8f9"/><stop offset=".55" stop-color="#7c3aed"/>
+<stop offset=".82" stop-color="#f472b6"/><stop offset="1" stop-color="#2b1a52"/></radialGradient>
+<radialGradient id="orbAHalo" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#7c3aed" stop-opacity=".42"/><stop offset=".55" stop-color="#22d3ee" stop-opacity=".14"/>
+<stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+</defs>
+<style><![CDATA[
+.rot { animation: rot 20s linear infinite; transform-origin: 230px 230px; }
+@keyframes rot { to { transform: rotate(360deg); } }
+.pulse { animation: pulse 5s ease-in-out infinite alternate; transform-origin: 230px 230px; }
+@keyframes pulse { from { transform: scale(.96); } to { transform: scale(1.04); } }
+]]></style>
+<rect width="460" height="460" fill="#070b14"/>
+<g class="pulse"><circle cx="230" cy="230" r="204.6" fill="url(#orbAHalo)"/>
+<g filter="url(#orbAPlasma)"><circle cx="230" cy="230" r="132" fill="url(#orbACore)"/></g>
+<circle cx="230" cy="230" r="132" fill="none" stroke="#a5f3fc" stroke-opacity=".4" stroke-width="1.5"/>
+<ellipse cx="230" cy="174.56" rx="58.08" ry="25.08" fill="#ffffff" opacity=".16" transform="rotate(-18 230 174.56)"/></g>
+<g class="rot" fill="none">
+<ellipse cx="230" cy="230" rx="190" ry="66" stroke="url(#ring)" stroke-opacity=".55" stroke-width="1.6" transform="rotate(-16 230 230)"/>
+<ellipse cx="230" cy="230" rx="190" ry="66" stroke="url(#ring)" stroke-opacity=".32" stroke-width="1.2" transform="rotate(28 230 230)"/>
+<ellipse cx="230" cy="230" rx="176" ry="176" stroke="#a78bfa" stroke-opacity=".2" stroke-width="1" stroke-dasharray="3 10"/>
+</g>
+<text x="230" y="440" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="3" fill="#4d5b72">feTurbulence · feDisplacementMap</text>
+</svg>
